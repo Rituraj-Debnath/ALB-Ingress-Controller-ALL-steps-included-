@@ -1,0 +1,5 @@
+TO clear all things without any manual effort,, first start removing with ingress,,,like k delete ing ingress ,,so after ingress delete,,
+the ingress controller will automatically clear up ALB, TG, SG all things,,,
+
+Then delete Deploy, services , and at last delete the cluster and nodegroups with one command using eksctl delete cluster --name cluster-name --region ap-south-1
+
